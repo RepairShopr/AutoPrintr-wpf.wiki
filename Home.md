@@ -9,7 +9,7 @@ Welcome to the AutoPrintr wiki!
 
 # For Developers
 
-* [Building AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Building-AutoPrintr)
 * [Contributing](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Contributing)
+* [Building AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Building-AutoPrintr)
 * [Installer](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Installer)
 * [Releasing new version](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Releasing-new-version)
