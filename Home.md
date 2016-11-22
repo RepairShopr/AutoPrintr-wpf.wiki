@@ -6,7 +6,6 @@ Welcome to the AutoPrintr wiki!
 
 # For Developers
 
-* App configuration
 * [Building AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Building-AutoPrintr)
 * [Contributing](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Contributing)
 * [Installer](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Installer)
