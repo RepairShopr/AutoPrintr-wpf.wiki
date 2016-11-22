@@ -34,7 +34,6 @@ If you have changes you would like to contribute to the best practices guideline
 5. Fix bugs
 6. Document code
 7. When all is works - commit feature to develop branch
-
 * Release major version only in Monday morning
-* Release minor version only in morning Monday—Friday
+* Release minor version only in morning Monday — Friday
 * Release new build and bug fix build at any time
