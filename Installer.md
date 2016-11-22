@@ -9,3 +9,5 @@
 ## Result:
 
 "Setup.exe" - This package are perfect for distributing over the internet, via disc or other media.
+
+When you run the "Setup.exe", it will automatically detect the running application and service and will stop them automatically. Will install a new version and start the service.
