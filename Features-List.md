@@ -5,8 +5,11 @@
   * Instant automatic printing of documents from repairshopr.com 
   * Document type
   * Print automatically generated documents or only manual print via web site
-  * Print method
+  * Print quantity
   * Register
-* Real time list of print jobs with they state
-* Autorun for user, all users or service
+  * Rotation
+  * Print mode
+* Real time list of print jobs with they state, filters and delete options
+* Run and stop the service
+* Add to Windows startup
 * Logs
