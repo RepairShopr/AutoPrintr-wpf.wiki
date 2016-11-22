@@ -4,6 +4,7 @@ Welcome to the AutoPrintr wiki!
 
 * [Features list](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Features-list)
 * [Installing AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Installing)
+* [Start/Stop Service](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Start-stop-service)
 * [Uninstalling AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Uninstalling)
 
 # For Developers
