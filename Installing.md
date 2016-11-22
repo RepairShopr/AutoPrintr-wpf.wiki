@@ -1,3 +1,8 @@
+# Requirements
+ * The .NET 4.5 Framework
+
+# Installing
+
 1. Run "Setup.exe" file
 2. Install wizard will be run
 
