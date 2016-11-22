@@ -3,6 +3,7 @@ Welcome to the AutoPrintr wiki!
 # For Users
 
 * [Features list](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Features-list)
+* [Uninstalling AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Uninstalling)
 
 # For Developers
 
@@ -10,4 +11,3 @@ Welcome to the AutoPrintr wiki!
 * [Contributing](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Contributing)
 * [Installer](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Installer)
 * [Releasing new version](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Releasing-new-version)
-* [Uninstalling AutoPrintr](https://github.com/RepairShopr/AutoPrintr-wpf/wiki/Uninstalling)
